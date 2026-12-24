@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>snc0x: five things, one extension cord</title>
+<meta name="description" content="Wisp, Meow API, PayXmint, PrintFast and a Coursera extension, all plugged into the same cord. Flip a switch and try them.">
+<meta name="theme-color" content="#d5e6d4">
+<meta property="og:title" content="snc0x: five things, one extension cord">
+<meta property="og:description" content="Flip a switch and try them.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<main id="house">
+  <svg id="cord" aria-hidden="true"></svg>
+
+  <!-- the switchboard -->
+  <section class="room hero" id="top" style="--wall:#d5e6d4;--oil:#2c6a5a">
+    <div class="say">
+      <p class="hand sig">snc<span class="zero">0</span>x</p>
+      <h1>I made five things. They all run off this board.</h1>
+      <p class="lede">A cable app, an API shop, a payment system, a print queue, and one browser extension that came with a disclaimer.</p>
+    </div>
+    <div class="board" data-out>
+      <i class="screw a"></i><i class="screw b"></i><i class="screw c"></i><i class="screw d"></i>
+      <ul id="board"></ul>
+      <p class="hand boardnote">flip one <svg viewBox="0 0 60 34" width="46" aria-hidden="true"><path d="M56 30C40 32 16 28 8 8M3 17 8 6l11 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
+    </div>
+  </section>
+
+  <!-- wisp -->
+  <section class="room" id="wisp" data-tape="wisp" data-line=".78" data-side="right" style="--wall:#cfe1ec;--oil:#2a5a86">
+    <div class="say">
+      <h2>Wisp</h2>
+      <p class="lede">Plug an iPhone into Windows and your albums turn into folders called 100APPLE and 101APPLE.</p>
+      <p>Wisp reads the real albums off the phone, names and all, and lets you drag them onto the PC. No phone app, no Wi‑Fi, just the cable you charge with.</p>
+      <p class="go"><a href="https://wisp.sanchiiiit.workers.dev" target="_blank" rel="noopener">Get Wisp <svg viewBox="0 0 16 16" width="15" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    </div>
+    <div class="thing" data-in>
+      <svg class="art" viewBox="0 0 460 330" role="group" aria-label="An iPhone joined to a PC by a cable">
+        <path class="wire" d="M92 262C92 316 150 312 200 306S262 292 262 262" />
+        <g id="fly"></g>
+        <g class="o">
+          <rect x="190" y="40" width="250" height="180" rx="10" fill="#f6f3ea"/>
+          <path d="M288 220h54l8 40h-70z" fill="#c9c4b4"/><rect x="236" y="256" width="158" height="12" rx="4" fill="#f6f3ea"/>
+          <rect x="204" y="54" width="222" height="152" rx="4" fill="#fff"/>
+          <path d="M204 80h222" />
+          <rect x="28" y="24" width="128" height="240" rx="22" fill="#23252b"/>
+          <rect x="37" y="33" width="110" height="222" rx="14" fill="#fff"/>
+        </g>
+        <text x="214" y="73" class="t s" id="pcpath">This PC</text>
+        <text x="49" y="60" class="t b">Albums</text>
+        <g id="albums"></g>
+        <g id="folders"></g>
+      </svg>
+      <p class="readout" id="wispOut" aria-live="polite">Tap an album on the phone.</p>
+    </div>
+    <dl class="plate"><div><dt>Type</dt><dd>Desktop app, Windows 11 and macOS</dd></div><div><dt>Made of</dt><dd>Rust, Tauri</dd></div><div><dt>Speed</dt><dd>26 MB/s over USB</dd></div><div><dt>Weight</dt><dd>about 2.5 MB</dd></div></dl>
+  </section>
+
+  <!-- meow -->
+  <section class="room" id="meow" data-tape="meow api" data-side="left" style="--wall:#f3e2a6;--oil:#1f5d63">
+    <div class="say">
+      <h2>Meow API</h2>
+      <p class="lede">An API shop that works like an electricity meter.</p>
+      <p>Put money in, take a key, call an API. It checks UPI IDs and looks up bank branches, and each call that works moves the meter a little. Calls that fail are free.</p>
+      <p class="go"><a href="https://presenting-minolta-jade-other.trycloudflare.com" target="_blank" rel="noopener">Open Meow API <svg viewBox="0 0 16 16" width="15" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    </div>
+    <div class="thing" data-in>
+      <svg class="art" viewBox="0 0 460 350" role="img" aria-label="An electricity meter with a black cat lying on top of it">
+        <g id="tail"><path d="M334 112c46 6 60 40 44 72-8 16-26 12-24-2" fill="none" stroke="#1d1b16" stroke-width="17" stroke-linecap="round"/></g>
+        <g class="o">
+          <path d="M118 112h224a16 16 0 0 1 16 16v148a44 44 0 0 1-44 44H146a44 44 0 0 1-44-44V128a16 16 0 0 1 16-16z" fill="#e9e6db"/>
+          <circle cx="230" cy="206" r="78" fill="#fbfaf5"/>
+          <rect x="176" y="166" width="108" height="34" rx="4" fill="#1d1b16"/>
+          <rect x="168" y="222" width="124" height="14" rx="7" fill="#c9c4b4"/>
+        </g>
+        <text id="digits" x="230" y="191" text-anchor="middle" class="t num" style="fill:#f7d774">00000</text>
+        <text x="230" y="216" text-anchor="middle" class="t xs">calls</text>
+        <rect id="disc" x="180" y="224" width="16" height="10" rx="2" fill="#d2361f"/>
+        <text x="230" y="262" text-anchor="middle" class="t b" id="purse">₹10.00 left</text>
+        <g id="cat">
+          <path d="M112 112c-4-34 22-56 60-56h116c40 0 58 26 56 56z" fill="#1d1b16"/>
+          <path d="M96 96c-6-20-4-46 2-60l24 16c10-4 26-4 36 0l24-16c6 14 8 40 2 60-6 18-24 26-44 26S102 114 96 96z" fill="#1d1b16"/>
+          <g id="eyes"><ellipse cx="122" cy="78" rx="10" ry="11" fill="#f7d774"/><ellipse cx="158" cy="78" rx="10" ry="11" fill="#f7d774"/><g id="pupils"><ellipse cx="122" cy="78" rx="3.4" ry="8" fill="#1d1b16"/><ellipse cx="158" cy="78" rx="3.4" ry="8" fill="#1d1b16"/></g></g>
+          <path d="M136 94h8l-4 5z" fill="#e79a8c"/><path d="M96 90 74 86M96 97l-22 4M184 90l22-4M184 97l22 4" stroke="#8d8878" stroke-width="2" stroke-linecap="round"/>
+          <path d="M300 104c8 0 14 10 14 40v14" fill="none" stroke="#1d1b16" stroke-width="16" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <div class="controls"><button class="push" id="call">Look up a bank branch</button></div>
+      <p class="readout mono" id="meowOut" aria-live="polite">POST /api/v1/ifsc-lookup</p>
+    </div>
+    <dl class="plate"><div><dt>Type</dt><dd>Pay-per-call API shop</dd></div><div><dt>Made of</dt><dd>Plain JavaScript, Postgres, Razorpay</dd></div><div><dt>Charges</dt><dd>only when a call works</dd></div><div><dt>Meter above</dt><dd>a toy, with a made-up ₹0.50 rate</dd></div></dl>
+  </section>
+
+  <!-- payxmint -->
+  <section class="room" id="payxmint" data-tape="payxmint" data-side="right" style="--wall:#f2cbc6;--oil:#7a2c43">
+    <div class="say">
+      <h2>PayXmint</h2>
+      <p class="lede">Money lands in a UPI account. Which order was it for?</p>
+      <p>PayXmint watches payments arrive, matches each one to its order by amount and note, then tells the shop’s website with a signed message. One payment can only ever settle one order.</p>
+      <p class="go"><a href="https://payxmint.com" target="_blank" rel="noopener">Open PayXmint <svg viewBox="0 0 16 16" width="15" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    </div>
+    <div class="thing" data-in>
+      <div class="till">
+        <svg class="art box" viewBox="0 0 230 250" role="img" aria-label="A payment soundbox">
+          <g id="waves" fill="none" stroke="#7a2c43" stroke-width="5" stroke-linecap="round"><path d="M54 34q61-44 122 0"/><path d="M74 52q41-30 82 0"/></g>
+          <g class="o"><path d="M34 74h162a18 18 0 0 1 18 18l-8 128a18 18 0 0 1-18 16H42a18 18 0 0 1-18-16L16 92a18 18 0 0 1 18-18z" fill="#2f6fe0"/><rect x="40" y="92" width="150" height="58" rx="6" fill="#10203e"/></g>
+          <text x="115" y="116" text-anchor="middle" class="t s" style="fill:#9fc0ff" id="boxTop">waiting</text>
+          <text x="115" y="139" text-anchor="middle" class="t num" style="fill:#fff" id="boxAmt">₹ –</text>
+          <g fill="#10203e" id="grill"></g>
+        </svg>
+        <ol class="slip" id="orders" aria-label="Orders waiting for payment"></ol>
+      </div>
+      <div class="controls"><button class="push" id="pay">Send a payment</button></div>
+      <p class="readout" id="payOut" aria-live="polite">Two of these orders cost the same.</p>
+    </div>
+    <dl class="plate"><div><dt>Type</dt><dd>UPI payment gateway, version 5</dd></div><div><dt>Made of</dt><dd>Next.js, Prisma, Playwright</dd></div><div><dt>Commits</dt><dd>1,055 since May 2026</dd></div><div><dt>Where</dt><dd><a href="https://payxmint.com">payxmint.com</a></dd></div></dl>
+  </section>
+
+  <!-- printfast -->
+  <section class="room" id="printfast" data-tape="printfast" data-side="left" style="--wall:#dde6b0;--oil:#53682a">
+    <div class="say">
+      <h2>PrintFast</h2>
+      <p class="lede">The campus xerox shop, without the crowd at the counter.</p>
+      <p>Scan the shop’s QR, send the file, choose colour page by page, pay. The shop prints it and you walk in with four digits.</p>
+      <p class="go"><a href="https://predicted-unlike-entity-sorry.trycloudflare.com" target="_blank" rel="noopener">Open PrintFast <svg viewBox="0 0 16 16" width="15" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    </div>
+    <div class="thing" data-in>
+      <svg class="art" viewBox="0 0 460 340" role="img" aria-label="A photocopier printing a sheet with a pickup code">
+        <defs><clipPath id="slot"><rect x="0" y="176" width="460" height="164"/></clipPath></defs>
+        <g class="o">
+          <path d="M96 96h268l14 22H82z" fill="#5b5f5a"/>
+          <rect x="74" y="116" width="312" height="196" rx="12" fill="#ecebe2"/>
+          <rect x="292" y="132" width="76" height="28" rx="4" fill="#53682a"/>
+          <rect x="106" y="168" width="248" height="14" rx="7" fill="#23252b"/>
+          <path d="M100 312v14M360 312v14"/>
+        </g>
+        <text x="330" y="152" text-anchor="middle" class="t s" style="fill:#e6f2c4" id="lcd">ready</text>
+        <g clip-path="url(#slot)"><g id="sheet" class="o"><rect x="132" y="30" width="196" height="146" fill="#fff"/>
+          <g class="noline"><text x="150" y="66" class="t s" id="sheetName">Lab record.pdf</text><text x="150" y="86" class="t xs">6 pages, 2 in colour</text><text x="150" y="146" class="t code" id="code">4027</text></g></g></g>
+      </svg>
+      <div class="controls"><button class="push" id="print">Print one</button></div>
+      <p class="readout" id="printOut" aria-live="polite">6 pages with 2 in colour is ₹28. On both sides, ₹23.80.</p>
+    </div>
+    <dl class="plate"><div><dt>Type</dt><dd>Ordering for campus print shops</dd></div><div><dt>Made of</dt><dd>Next.js, Postgres, an Electron print agent</dd></div><div><dt>Fits</dt><dd>one phone screen at a time</dd></div><div><dt>Needs</dt><dd>no account to order</dd></div></dl>
+  </section>
+
+  <!-- coursera -->
+  <section class="room" id="coursera" data-tape="coursera" data-side="right" style="--wall:#dad4ea;--oil:#463f77">
+    <div class="say">
+      <h2 class="long">fck‑courcera</h2>
+      <p class="lede">Yes, that’s the real name of the repo. Yes, it’s spelled like that.</p>
+      <p>A Chrome extension that marks every video and reading in a course as done while the tab sits there, and can hand the quizzes to Gemini. Built to learn how extensions work. Using it on a real course can break Coursera’s honour code, and the README opens by saying so.</p>
+      <p class="go"><a href="https://github.com/8nc0x/fck-courcera" target="_blank" rel="noopener">See the code <svg viewBox="0 0 16 16" width="15" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://youtu.be/sHyPtgfuyMg" target="_blank" rel="noopener">Watch it work <svg viewBox="0 0 16 16" width="15" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    </div>
+    <div class="thing" data-in>
+      <svg class="art" viewBox="0 0 460 340" role="img" aria-label="An old television showing a course list">
+        <g class="o"><path d="M190 62 142 12M262 62l46-52"/><rect x="58" y="58" width="344" height="244" rx="24" fill="#a4552f"/><rect x="80" y="80" width="238" height="200" rx="26" fill="#f4f2ff"/><circle cx="360" cy="112" r="19" fill="#ecebe2"/><circle cx="360" cy="164" r="19" fill="#ecebe2"/><path d="M360 112l9-11M360 164l-11 9"/><path d="M340 214h40M340 230h40M340 246h40M112 302l-10 24M348 302l10 24"/></g>
+        <text x="102" y="112" class="t b">Week 3</text><text x="298" y="112" text-anchor="end" class="t s" id="pct">0%</text>
+        <g id="lessons"></g>
+      </svg>
+      <div class="controls"><button class="push" id="finish">Complete materials</button></div>
+      <p class="readout" id="tvOut" aria-live="polite">1 h 52 min left.</p>
+    </div>
+    <dl class="plate"><div><dt>Type</dt><dd>Chrome extension</dd></div><div><dt>Made of</dt><dd>Plain JavaScript</dd></div><div><dt>Made with</dt><dd><a href="https://sakura-tree.vercel.app/">Arya</a>, <a href="https://github.com/dietcokezerosugar">dietcoke</a></dd></div><div><dt>Where</dt><dd><a href="https://github.com/8nc0x/fck-courcera">GitHub, 11 stars</a></dd></div></dl>
+  </section>
+
+  <!-- the free socket -->
+  <section class="room last" id="hello" data-side="right" data-line=".62" style="--wall:#d5e6d4;--oil:#2c6a5a">
+    <div class="say">
+      <h2>One socket is still free.</h2>
+      <p class="links"><a href="https://github.com/8nc0x">GitHub</a><a href="https://x.com/snc0x">X</a></p>
+    </div>
+    <div class="thing end">
+      <svg class="art" viewBox="0 0 460 260" role="img" aria-label="An empty wall socket, with the plug hanging beside it">
+        <g class="o"><rect x="60" y="30" width="170" height="170" rx="14" fill="#f8f6ee"/><circle cx="145" cy="82" r="13" fill="#23252b"/><circle cx="112" cy="140" r="10" fill="#23252b"/><circle cx="178" cy="140" r="10" fill="#23252b"/></g>
+        <g class="o" id="plug" data-in><rect x="318" y="104" width="76" height="62" rx="12" fill="#f2542d"/><path d="M334 166v24M378 166v24" stroke-width="9"/><path d="M356 166v32" stroke-width="12"/></g>
+      </svg>
+    </div>
+  </section>
+</main>
+<script src="main.js"></script>
+</body>
+</html>
